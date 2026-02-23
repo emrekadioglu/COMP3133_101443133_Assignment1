@@ -1,0 +1,19 @@
+================================================================================
+6. SAMPLE USER DETAIL (for testing login) - Include this in your submission DOCX
+================================================================================
+
+Create this user first using the Signup mutation, then use these credentials
+to test the Login query.
+
+  Username: john_doe
+  Email:    john@example.com
+  Password: password123
+
+Steps for tester:
+  1. Run the app (npm install, npm run dev).
+  2. Ensure MongoDB is running; ensure .env has MONGODB_URI or use default.
+  3. Optionally create the user: run Signup mutation with the above details.
+  4. Run Login query with usernameOrEmail: "john_doe" and password: "password123"
+     (or use "john@example.com" as usernameOrEmail).
+
+================================================================================
